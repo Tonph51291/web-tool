@@ -1,0 +1,47 @@
+{
+  "common": {
+    "loading": "Đang tải...",
+    "success": "Thành công",
+    "error": "Lỗi",
+    "confirm": "Xác nhận",
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "delete": "Xóa",
+    "search": "Tìm kiếm",
+    "password": "Mật khẩu",
+    "email": "Email",
+    "name": "Họ và tên"
+  },
+  "auth": {
+    "login_title": "Đăng Nhập Tài Khoản",
+    "login_description": "Nhập email và mật khẩu của bạn để truy cập hệ thống",
+    "register_title": "Đăng Ký Tài Khoản",
+    "register_description": "Tạo tài khoản để đặt mua và lưu trữ license key phần mềm",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "logout": "Đăng xuất",
+    "login_google": "Tiếp tục với Google",
+    "no_account": "Chưa có tài khoản?",
+    "have_account": "Đã có tài khoản?",
+    "register_now": "Đăng ký ngay",
+    "login_now": "Đăng nhập ngay",
+    "success": {
+      "login_success": "Đăng nhập thành công!",
+      "register_success": "Đăng ký tài khoản thành công!",
+      "logout_success": "Đã đăng xuất"
+    },
+    "error": {
+      "login_failed": "Đăng nhập thất bại",
+      "register_failed": "Đăng ký thất bại",
+      "invalid_credentials": "Email hoặc mật khẩu không chính xác",
+      "email_required": "Vui lòng nhập email",
+      "password_required": "Vui lòng nhập mật khẩu"
+    }
+  },
+  "common_error": {
+    "unknown_error": "Đã xảy ra lỗi không xác định, vui lòng thử lại!",
+    "network_error": "Lỗi kết nối mạng, vui lòng kiểm tra lại đường truyền",
+    "invalid_or_expired_token": "Phiên đăng nhập đã hết hạn, vui lòng đăng nhập lại"
+  }
+}
+

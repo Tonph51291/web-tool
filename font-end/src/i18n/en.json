@@ -1,0 +1,47 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "success": "Success",
+    "error": "Error",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "search": "Search",
+    "password": "Password",
+    "email": "Email",
+    "name": "Full Name"
+  },
+  "auth": {
+    "login_title": "Sign In",
+    "login_description": "Enter your email and password to access your account",
+    "register_title": "Sign Up",
+    "register_description": "Create an account to purchase and manage your software license keys",
+    "login": "Sign In",
+    "register": "Sign Up",
+    "logout": "Sign Out",
+    "login_google": "Continue with Google",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "register_now": "Sign up now",
+    "login_now": "Sign in now",
+    "success": {
+      "login_success": "Signed in successfully!",
+      "register_success": "Account registered successfully!",
+      "logout_success": "Signed out successfully"
+    },
+    "error": {
+      "login_failed": "Sign in failed",
+      "register_failed": "Sign up failed",
+      "invalid_credentials": "Invalid email or password",
+      "email_required": "Please enter your email",
+      "password_required": "Please enter your password"
+    }
+  },
+  "common_error": {
+    "unknown_error": "An unknown error occurred, please try again!",
+    "network_error": "Network error, please check your internet connection",
+    "invalid_or_expired_token": "Session expired or invalid, please sign in again"
+  }
+}
+

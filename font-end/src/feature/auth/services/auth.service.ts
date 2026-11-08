@@ -1,34 +1,53 @@
 import apiClient from "@/lib/axios";
-import { ApiResponse } from "@/types/api.types";
-import { AuthResponseData, LoginDto, RegisterDto, User } from "@/types/auth.types";
+import {
+  LoginDto,
+  LoginResponseData,
+  RegisterDto,
+  RegisterResponseData,
+  SendRegisterOtpDto,
+  SendOtpResponseData,
+  VerifyRegisterOtpDto,
+  VerifyOtpResponseData,
+  GoogleAuthResponseData,
+  UserProfileResponseData,
+  LogoutResponseData,
+} from "@/types/auth.types";
 
 export const authService = {
-  login: async (data: LoginDto): Promise<AuthResponseData> => {
-    const res = await apiClient.post<ApiResponse<AuthResponseData>>("/auth/login", data);
-    if (!res.data.data) {
-      throw new Error(res.data.message || "Đăng nhập thất bại");
-    }
-    return res.data.data;
+  login: async (data: LoginDto): Promise<LoginResponseData> => {
+    const res = await apiClient.post<LoginResponseData>("/auth/login", data);
+    return res.data;
   },
 
-  register: async (data: RegisterDto): Promise<AuthResponseData> => {
-    const res = await apiClient.post<ApiResponse<AuthResponseData>>("/auth/register", data);
-    if (!res.data.data) {
-      throw new Error(res.data.message || "Đăng ký thất bại");
-    }
-    return res.data.data;
+  register: async (data: RegisterDto): Promise<RegisterResponseData> => {
+    const res = await apiClient.post<RegisterResponseData>("/auth/register", data);
+    return res.data;
   },
 
-  logout: async (): Promise<void> => {
-    await apiClient.post("/auth/logout");
+  sendRegisterOTP: async (data: SendRegisterOtpDto): Promise<SendOtpResponseData> => {
+    const res = await apiClient.post<SendOtpResponseData>("/auth/send-register-otp", data);
+    return res.data;
   },
 
-  getMe: async (): Promise<User> => {
-    const res = await apiClient.get<ApiResponse<User>>("/auth/me");
-    if (!res.data.data) {
-      throw new Error("Không thể lấy thông tin tài khoản");
-    }
-    return res.data.data;
+  verifyRegisterOTP: async (data: VerifyRegisterOtpDto): Promise<VerifyOtpResponseData> => {
+    const res = await apiClient.post<VerifyOtpResponseData>("/auth/verify-register-otp", data);
+    return res.data;
+  },
+
+  googleLogin: async (credential: string): Promise<GoogleAuthResponseData> => {
+    const res = await apiClient.post<GoogleAuthResponseData>("/auth/google", { credential });
+    return res.data;
+  },
+
+  logout: async (): Promise<LogoutResponseData> => {
+    const res = await apiClient.post<LogoutResponseData>("/auth/logout");
+    return res.data;
+  },
+
+  getMe: async (): Promise<UserProfileResponseData> => {
+    const res = await apiClient.get<UserProfileResponseData>("/auth/me");
+    return res.data;
   },
 };
 
+export default authService;

@@ -12,6 +12,9 @@ const envSchema = z.object({
   JWT_EXPIRES_IN: z.string().default('7d'),
   MAX_FILE_SIZE_MB: z.coerce.number().default(5),
   UPLOAD_DIR: z.string().default('uploads/proofs'),
+  GOOGLE_CLIENT_ID: z.string().optional(),
+  RESEND_API_KEY: z.string().optional(),
+  RESEND_FROM_EMAIL: z.string().default('AutoTool.dev <onboarding@resend.dev>'),
 });
 
 const parsedEnv = envSchema.safeParse(process.env);

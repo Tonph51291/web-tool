@@ -1,3 +1,7 @@
+import VietnamFlag from "../../public/assets/icon/vietnam-flag.png";
+import EngFlag from "../../public/assets/icon/eng-flag.png";
+import { StaticImageData } from "next/image";
+
 export const USER_ROLES = {
   USER: "USER",
   ADMIN: "ADMIN",
@@ -42,3 +46,17 @@ export const PAYMENT_STATUS_LABELS: Record<PaymentStatusType, { label: string; c
   REJECTED: { label: "Từ chối", color: "danger" },
 };
 
+
+export enum _LanguageCode {
+  VI = "vi",
+  EN = "en",
+}
+
+export const _LanguagesMap = [
+  { code: _LanguageCode.VI, label: "Tiếng Việt", icon: VietnamFlag },
+  { code: _LanguageCode.EN, label: "English", icon: EngFlag },
+] as ReadonlyArray<{
+  code: _LanguageCode;
+  label: string;
+  icon: StaticImageData;
+}>;
